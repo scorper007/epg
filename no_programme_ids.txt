@@ -1,13 +1,2 @@
-egoist-tv
-egoist-tv-hd
-food-network-hd
-id-xtra
-id-xtra-hd
-love-story-hd
-ntv-mir
-okko-sport2-hd
-sankt-peterburg
-sankt-peterburg-hd
-sportivnyj-hd
 tlc
 tlc-hd-orig
