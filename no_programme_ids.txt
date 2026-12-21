@@ -1,4 +1,2 @@
-hgtv-hd
-qsport-hd
-sport1-ua
-sport2-ua
+food-network-hd
+vhska-hd-orig
